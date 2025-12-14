@@ -1,25 +1,31 @@
 import os
 import pickle
 
-global ALComidas
-global ALPesos
+ALComidas = None
+ALPesos = None
 
 #___________________________________________________________________________
+#................APERTURA.................
 def Main():
+    global ALComidas, ALPesos
     AFComidas = "E:\\PROGRAMA.PY\\Comidas.dat"
     AFPesos = "E:\\PROGRAMA.PY\\Pesos.dat"
     if not os.path.exists(AFComidas):
-        ALComidas = open(AFComidas, "w + b")
+        ALComidas = open(AFComidas, "w+b")
     else:
-        ALComidas = open(AFComidas, "r + b")
+        ALComidas = open(AFComidas, "r+b")
 
     if not os.path.exists(AFPesos):
-        ALPesos = open(AFPesos, "w + b")
+        ALPesos = open(AFPesos, "w+b")
     else:
-        ALPesos = open(AFPesos, "r + b")
+        ALPesos = open(AFPesos, "r+b")
+
+Main()
 #___________________________________________________________________________
 def Cierre():
+    global ALComidas, ALPesos
     ALComidas.close()
+    ALPesos.close()
 #___________________________________________________________________________
 class Comidas():
     def __init__ (self):
@@ -39,18 +45,16 @@ def limpiar():
     elif os.name == "ce" or os.name == "nt" or os.name == "dos":
         os.system ("cls")
 #___________________________________________________________________________
-
-
-
-
 def IngresoComidas():
-
+    pass
 def IngresoPeso():
-
+    pass
 def Listados():
+    pass
 #___________________________________________________________________________
 def Menu():
-    print("::::::::::::Bienvenido"::::::::::::)
+    global ALComidas, ALPesos
+    print("::::::::::::Bienvenido::::::::::::")
     print("Ingreso de comidas")
     print("Ingreso de pesos")
     print("Listados")

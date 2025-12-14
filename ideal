@@ -1,22 +1,31 @@
-🔜ingresar comidas:
-    nombre
-    calorias
-
-        Sumar calorias a contador
-        cont + comidas
-
-🔜exhibir calorias comsumidas hasta el momento
-
-🔜que actualice el contador a 0 por dia
-
-🔜mostrar listado de dias:
-    dia  +  peso  +  calorias totaltes  +  deficit del dia  +  agua  +  ejercicio S/N
-
+PROGRAMA
+Consiste en una app que automatize un poco mi trabajo, porque estoy en deficit calorico con sabrás, siempre te pregunto las calorias día tras día, eso lo voy a seguir haciendo, pero la cosa esta en que me gustaría poder cargar los datos que tenga de una forma mas rapida, todo en esta app que crearia, tiene que ser un .exe ejecutable en cualquier pc o telefono
 
 🔜validacion de limite de calorias:
         preguntar al primer ingreso del dia si es dia de ejercicio
         definir limite calórico dependiendo del dia
-        avisar 
+        avisar, luego de la carga de datos mas reciente, si la suma supera o no el indice asignado para ese dia.
+
+🔜ingresar comidas:
+    nombre
+    calorias
+
+        Sumar calorias
+        Sumas = suma + comidas
+
+        exhibir calorias comsumidas hasta el momento
+
+🔜que actualice el contador a 0 por dia (tiene que haber una forma de que todo los imput que haga, se categoricen por dia, es decir, tiene qu eestar la posibilidad de seguir cargando cosas aunque cierre la app, pero que reinicie el contador en 0 para el siguiente dia)
+
+🔜mostrar listado:
+de comidas: nombre  +  calorias  +  contador de calorias totales
+de dias:  dia  +  peso  +  calorias totaltes consumidas  +  deficit logrado +  agua  +  ejercicio S/N
+
+de semana: [dia  +  peso  +  calorias totaltes consumidas  +  deficit logrado +  agua  +  ejercicio S/N] (los 7 dias asignados a la semana, debe reconocerlos la funcion que haga de calendario) tambien debe incluirse cuantos kilos perdi en la semana entera desde el ultimo numero de peso de la semana anterior, tambien incluir el deficit logrado en la semana, que sería una semana de los deficits diarios
+
+resumen 5 semanas: cuantos kilos perdi en todo ese tiempo (suma de los kilos perdidos por semana) 
+        exhibir uan cartel que diga "no te rindas, sigue así!!"
 
 🔜 ACTUALIZADOR DE PESO Y COMIDAS
-        En caso de error, poder modificar el registro. 
+        En caso de error, poder modificar el registro, cualquier registro.
+        Poder modificar el registro de cualquier dia, sin importar que dia se esté. 
