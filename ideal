@@ -1,0 +1,22 @@
+🔜ingresar comidas:
+    nombre
+    calorias
+
+        Sumar calorias a contador
+        cont + comidas
+
+🔜exhibir calorias comsumidas hasta el momento
+
+🔜que actualice el contador a 0 por dia
+
+🔜mostrar listado de dias:
+    dia  +  peso  +  calorias totaltes  +  deficit del dia  +  agua  +  ejercicio S/N
+
+
+🔜validacion de limite de calorias:
+        preguntar al primer ingreso del dia si es dia de ejercicio
+        definir limite calórico dependiendo del dia
+        avisar 
+
+🔜 ACTUALIZADOR DE PESO Y COMIDAS
+        En caso de error, poder modificar el registro. 
